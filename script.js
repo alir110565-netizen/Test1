@@ -77,6 +77,7 @@ function setupTheme() {
   button.addEventListener("click", () => {
     const site = $(".site");
     const light = site.classList.toggle("light-theme");
+    document.querySelector('meta[name="theme-color"]').setAttribute("content", light ? "#f5f3f0" : "#dc2626");
     button.innerHTML = `<i data-lucide="${light ? "moon" : "sun"}"></i>`;
     button.setAttribute("aria-label", light ? "Switch to dark mode" : "Switch to light mode");
     refreshIcons();
